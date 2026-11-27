@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cabinet Conseils 3e Œil Gabon</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#ffffff;--ink:#17174a;--muted:#585d84;--brand:#1f66e0;--brand-ink:#ffffff;
+  --soft:#dde7fb;--mint:#e8f0ff;--dark:#1a1a4d;--line:#e1e5f2;--card:#ffffff;--accent:#3b8cff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#12123a;--ink:#eef1ff;--muted:#a9afd6;--brand:#5b9bff;--brand-ink:#0f1038;
+  --soft:#23245e;--mint:#1a1c52;--dark:#0d0d2e;--line:#2c2e6b;--card:#181a4a;--accent:#3b8cff;}}
+:root[data-theme="dark"]{--bg:#12123a;--ink:#eef1ff;--muted:#a9afd6;--brand:#5b9bff;--brand-ink:#0f1038;--soft:#23245e;--mint:#1a1c52;--dark:#0d0d2e;--line:#2c2e6b;--card:#181a4a;--accent:#3b8cff}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Poppins',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;line-height:1.6;font-size:16px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{line-height:1.15;margin:0;font-weight:500;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,5vw,3.4rem)}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem)}
+p{margin:0}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);padding:12px 26px;border-radius:999px;font-weight:500;font-size:.92rem;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:9;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.95rem}
+.logo svg{width:28px;height:28px}
+nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;font-size:.9rem}
+nav a:hover{color:var(--brand)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:999px;width:44px;height:44px;color:var(--ink);cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:currentColor;margin:4px auto}
+.hero{position:relative;padding:64px 0 40px;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-5%;top:0;width:60%;height:100%;background:radial-gradient(closest-side,var(--mint),transparent);z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center}
+.hero p.lead{color:var(--muted);margin:18px 0 28px;max-width:44ch}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+.pills{display:flex;gap:16px;justify-content:center;align-items:flex-end}
+.pill{width:30%;border-radius:999px;display:flex;align-items:center;justify-content:center;color:#fff}
+.pill svg{width:44%;height:auto}
+.pill.a{height:300px;background:linear-gradient(160deg,#2a7bff,#1445a8)}
+.pill.b{height:370px;background:linear-gradient(160deg,#9aa3b8,#4b5370);margin-bottom:-20px}
+.pill.c{height:300px;background:linear-gradient(160deg,#3a3d9e,#1a1a4d)}
+.sectors{padding:28px 0 8px;text-align:center;color:var(--muted)}
+.sectors ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px 36px;justify-content:center;font-weight:500;color:var(--ink)}
+section{padding:72px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px;flex-wrap:wrap}
+.head p{color:var(--muted);max-width:46ch}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px 14px 26px}
+.card .art{height:170px;border-radius:14px;display:flex;align-items:center;justify-content:center;color:#fff;margin-bottom:20px}
+.card .art svg{width:64px;height:64px}
+.card h3{font-size:1.2rem;margin:0 10px 10px}
+.card p{color:var(--muted);font-size:.92rem;margin:0 10px 10px}
+.card ul{margin:10px 10px 0;padding-left:18px;color:var(--muted);font-size:.9rem}
+.card li{margin-bottom:6px}
+.a1{background:linear-gradient(135deg,#2a7bff,#1445a8)}
+.a2{background:linear-gradient(135deg,#3a3d9e,#1a1a4d)}
+.a3{background:linear-gradient(135deg,#aab2c5,#5a627d)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.duo{display:flex;gap:16px;justify-content:center}
+.duo div{width:42%;height:340px;border-radius:999px}
+.duo div:first-child{background:linear-gradient(170deg,var(--soft),#7fa6f0);margin-top:40px}
+.duo div:last-child{background:linear-gradient(170deg,#2a7bff,#1a1a4d)}
+.about p{color:var(--muted);margin:16px 0 22px}
+.facts{border-top:1px solid var(--line)}
+.facts div{padding:16px 0;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:baseline}
+.facts b{font-size:1.7rem;font-weight:500;min-width:3ch;color:var(--brand)}
+.facts span{color:var(--muted);font-size:.9rem}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:90px 220px 1fr;gap:20px;align-items:center;padding:26px 28px;border-bottom:1px solid var(--line)}
+.steps li::before{content:"0" counter(s) ".";font-size:2.4rem;font-weight:500;color:var(--brand)}
+.steps li:first-child{background:var(--soft);border-radius:22px;border-bottom:0}
+.steps h3{font-size:1.05rem}
+.steps p{color:var(--muted);font-size:.9rem}
+.band{background:var(--dark);color:#e8f0ed}
+.band .head p{color:#b5bbe0}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.why article{border:1px solid #34378a;border-radius:22px;padding:28px}
+.why h3{font-size:1.1rem;margin-bottom:10px}
+.why p{color:#c4c9e8;font-size:.92rem}
+.circles{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+.circles div{border:1px solid var(--line);border-radius:36px;padding:34px 26px;background:var(--card)}
+.circles div:nth-child(2){box-shadow:0 14px 40px rgba(31,102,224,.16)}
+.circles h3{font-size:1.05rem;margin-bottom:8px}
+.circles p{color:var(--muted);font-size:.9rem}
+.circles svg{width:34px;height:34px;color:var(--brand);margin-bottom:12px}
+.center{text-align:center;max-width:620px;margin:0 auto 40px}
+.center p{color:var(--muted);margin-top:10px}
+footer{background:var(--dark);color:#e8f0ed;padding:64px 0 32px}
+footer .grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+footer h3{font-size:1.4rem;margin-bottom:16px}
+footer h4{margin:0 0 12px;font-weight:500;color:#b5bbe0;font-size:.9rem}
+footer ul{list-style:none;margin:0;padding:0;font-size:.92rem;display:grid;gap:8px}
+.sub{display:flex;gap:10px;border-bottom:1px solid #4a4fa8;padding-bottom:8px;max-width:360px}
+.sub input{flex:1;background:transparent;border:0;color:#fff;font:inherit;min-width:0}
+.sub input::placeholder{color:#a9afd6}
+.sub button{background:none;border:0;color:#fff;cursor:pointer;font:inherit}
+.msg{margin-top:10px;font-size:.88rem;color:#c4c9e8;min-height:1.4em}
+.copy{margin-top:44px;padding-top:20px;border-top:1px solid #34378a;color:#a9afd6;font-size:.82rem}
+.sticky-call{display:none}
+@media (max-width:860px){
+  .wrap{padding:0 20px}
+  section{padding:52px 0}
+  .burger{display:block}
+  nav{position:absolute;left:0;right:0;top:68px;background:var(--bg);border-bottom:1px solid var(--line);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:8px 20px 16px}
+  nav li a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
+  .nav>.btn{display:none}
+  .hero{padding:36px 0 24px}
+  .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:32px}
+  .pill.a,.pill.c{height:190px}.pill.b{height:240px;margin-bottom:-12px}
+  .cards,.why,.circles,footer .grid{grid-template-columns:1fr}
+  .duo div{height:240px}
+  .steps li{grid-template-columns:56px 1fr;gap:6px 14px;padding:20px 16px}
+  .steps li::before{font-size:1.7rem;grid-row:span 2}
+  .steps li p{grid-column:2}
+  .sticky-call{display:block;position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);z-index:9;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  footer{padding-bottom:90px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#accueil" aria-label="Cabinet Conseils 3e Œil Gabon">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--brand)"><path d="M2 16s5-9 14-9 14 9 14 9-5 9-14 9S2 16 2 16z"/><circle cx="16" cy="16" r="4.5" fill="currentColor"/></svg>
+      Cabinet Conseils 3e Œil
+    </a>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#expertises">Expertises</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#methode">Méthode</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="tel:+24166202901">Appeler</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<div class="hero" id="accueil">
+  <div class="wrap">
+    <div>
+      <h1>Le regard qui fait avancer votre entreprise.</h1>
+      <p class="lead">Cabinet de conseil en marketing, en informatique et en finance, au service des entreprises gabonaises, de la petite structure aux sociétés établies.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Demander un rendez-vous</a>
+        <a class="btn ghost" href="#expertises">Voir nos expertises</a>
+      </div>
+    </div>
+    <div class="pills" aria-hidden="true">
+      <div class="pill a"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 40V8m0 32h36M12 32l9-9 8 6 12-16"/></svg></div>
+      <div class="pill b"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="5" y="8" width="38" height="26" rx="3"/><path d="M16 42h16M24 34v8"/></svg></div>
+      <div class="pill c"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="17"/><path d="M24 12v24M30 17c-1-2-3-3-6-3-4 0-6 2-6 5s2 4 6 5 6 2 6 5-2 5-6 5c-3 0-5-1-6-3"/></svg></div>
+    </div>
+  </div>
+</div>
+
+<div class="sectors">
+  <div class="wrap">
+    Pour les commerces, PME, associations, start-up, professions libérales et entreprises en développement
+  </div>
+</div>
+
+<section id="expertises">
+  <div class="wrap">
+    <div class="head">
+      <h2>Trois expertises, un seul interlocuteur</h2>
+      <p>Chaque pôle répond à un besoin concret des entreprises au Gabon. Ensemble, ils couvrent la croissance, l’organisation et la rentabilité.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="art a1"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 40V8m0 32h36M12 32l9-9 8 6 12-16"/></svg></div>
+        <h3>Conseil en marketing</h3>
+        <p>Faire connaître votre entreprise et attirer des clients qui reviennent.</p>
+        <p><b>Pourquoi c’est utile au Gabon :</b> le marché est compact et les clients choisissent d’abord ceux qu’ils connaissent et en qui ils ont confiance. Une offre claire, une image soignée et une présence en ligne sur les réseaux et WhatsApp vous distinguent de concurrents souvent peu visibles.</p>
+        <ul><li>Positionnement et identité de marque</li><li>Stratégie digitale et réseaux sociaux</li><li>Plan de communication local</li></ul>
+      </article>
+      <article class="card">
+        <div class="art a2"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="5" y="8" width="38" height="26" rx="3"/><path d="M16 42h16M24 34v8"/></svg></div>
+        <h3>Conseil en informatique</h3>
+        <p>Des outils numériques adaptés, sûrs et simples à utiliser au quotidien.</p>
+        <p><b>Pourquoi c’est utile au Gabon :</b> beaucoup d’entreprises travaillent encore sur papier ou sur des fichiers dispersés. Digitaliser la caisse, le stock, la facturation et le site web fait gagner du temps, réduit les erreurs et protège vos données contre la perte et le piratage.</p>
+        <ul><li>Site web et applications sur mesure</li><li>Organisation du système d’information</li><li>Sécurité et sauvegarde des données</li></ul>
+      </article>
+      <article class="card">
+        <div class="art a3"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="17"/><path d="M24 12v24M30 17c-1-2-3-3-6-3-4 0-6 2-6 5s2 4 6 5 6 2 6 5-2 5-6 5c-3 0-5-1-6-3"/></svg></div>
+        <h3>Conseil en finance</h3>
+        <p>Une vision claire de vos chiffres pour décider sans improviser.</p>
+        <p><b>Pourquoi c’est utile au Gabon :</b> une trésorerie bien suivie évite les ruptures de paiement, et un dossier financier solide facilite l’accès au crédit bancaire, aux aides et aux appels d’offres. Vous savez où va votre argent et quand investir.</p>
+        <ul><li>Budget prévisionnel et suivi de trésorerie</li><li>Business plan et dossiers de financement</li><li>Tableaux de bord et analyse de rentabilité</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="apropos">
+  <div class="wrap">
+    <div class="duo" aria-hidden="true"><div></div><div></div></div>
+    <div>
+      <h2>Le troisième œil de votre direction</h2>
+      <p>Nous regardons votre entreprise avec le recul qui manque souvent à ceux qui la dirigent au quotidien. Nous prenons le temps de comprendre votre activité, votre marché local et vos moyens, puis nous proposons des actions réalistes que vous pouvez appliquer.</p>
+      <div class="facts">
+        <div><b>3</b><span>pôles complémentaires : marketing, informatique et finance.</span></div>
+        <div><b>1</b><span>interlocuteur unique qui coordonne l’ensemble de votre dossier.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="methode">
+  <div class="wrap">
+    <div class="head"><h2>Une méthode simple en trois étapes</h2></div>
+    <ol class="steps">
+      <li><h3>Diagnostic</h3><p>Nous écoutons, nous analysons votre situation et nous identifions ce qui freine votre croissance.</p></li>
+      <li><h3>Plan d’action</h3><p>Nous définissons des priorités claires, un calendrier et un budget adaptés à votre réalité.</p></li>
+      <li><h3>Accompagnement</h3><p>Nous vous aidons à mettre en œuvre, nous mesurons les résultats et nous ajustons avec vous.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head">
+      <h2>Ce que vous gagnez avec nous</h2>
+      <p>Trois bénéfices directs pour une entreprise gabonaise.</p>
+    </div>
+    <div class="why">
+      <article><h3>Plus de clients</h3><p>Une marque visible et crédible attire et fidélise, localement comme au-delà des frontières du pays.</p></article>
+      <article><h3>Une organisation plus solide</h3><p>Des outils numériques fiables font gagner du temps à vos équipes et sécurisent vos informations.</p></article>
+      <article><h3>Des décisions mieux fondées</h3><p>Des chiffres clairs vous permettent d’investir au bon moment et de convaincre banques et partenaires.</p></article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="center">
+      <h2>Ce qui nous distingue</h2>
+      <p>Un conseil qui connaît le contexte gabonais et qui reste concret.</p>
+    </div>
+    <div class="circles">
+      <div>
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3l11 4v8c0 7-5 12-11 14C10 27 5 22 5 15V7z"/></svg>
+        <h3>Connaissance du terrain</h3><p>Nous tenons compte des réalités du marché, des usages et de la réglementation au Gabon.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 4h14l5 5v19H7z"/><path d="M12 15h10M12 20h10"/></svg>
+        <h3>Conseils applicables</h3><p>Chaque recommandation est écrite, chiffrée et prête à être mise en œuvre.</p>
+      </div>
+      <div>
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="11" r="5"/><circle cx="23" cy="13" r="3.5"/><path d="M3 27c0-5 4-8 9-8s9 3 9 8M21 20c4 0 8 2 8 7"/></svg>
+        <h3>Relation de confiance</h3><p>Un suivi personnalisé et des échanges directs, sans jargon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <h3>Parlons de votre projet</h3>
+        <form class="sub" id="f" novalidate>
+          <input type="text" id="n" placeholder="Votre numéro ou votre e-mail" aria-label="Votre numéro ou votre e-mail">
+          <button type="submit">Être rappelé</button>
+        </form>
+        <p class="msg" id="m" role="status"></p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul><li><a href="#expertises">Expertises</a></li><li><a href="#apropos">À propos</a></li><li><a href="#methode">Méthode</a></li></ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul><li><a href="tel:+24166202901">+241 66 20 29 01</a></li><li><a href="https://wa.me/24166202901">Écrire sur WhatsApp</a></li><li>Gabon</li></ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 Cabinet Conseils 3e Œil Gabon. Tous droits réservés.</p>
+  </div>
+</footer>
+<a class="btn sticky-call" href="tel:+24166202901">Appeler le +241 66 20 29 01</a>
+
+<script>
+(function(){
+  var b=document.querySelector('.burger'),n=document.getElementById('menu');
+  b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded',false)}});
+  document.getElementById('f').addEventListener('submit',function(e){
+    e.preventDefault();var v=document.getElementById('n').value.trim(),m=document.getElementById('m');
+    m.textContent=v?'Merci. Pour une réponse rapide, appelez aussi le +241 66 20 29 01.':'Saisissez un numéro ou une adresse e-mail.';
+  });
+})();
+</script>
+</body>
+</html>
